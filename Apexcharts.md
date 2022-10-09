@@ -28,7 +28,7 @@ series:
 ```
 
 # Today - Filled
-
+![image](https://user-images.githubusercontent.com/1101579/194781165-0c0023d9-c7dc-4048-ae3a-be3550edd829.png)
 ```yaml
 type: custom:apexcharts-card
 span:
@@ -48,7 +48,6 @@ series:
     show:
       in_header: raw
       legend_value: false
-    extend_to: false
     type: area
     curve: smooth
     stroke_width: 0
@@ -79,7 +78,7 @@ apex_config:
 ```
 
 # Today + Day ahead
-
+![image](https://user-images.githubusercontent.com/1101579/194781205-1081fb73-613c-4e35-ab2e-35f437438c88.png)
 ```yaml
 type: custom:apexcharts-card
 span:
